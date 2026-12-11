@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#ffe4ec">
+  <title>ola amor</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="contenedor">
+    <section id="pantalla-inicio" class="pantalla activa">
+      <h1>quieres ser mi esposa? uwu</h1>
+      <p class="subtitulo">vamos amor osiosi</p>
+      <div class="botones">
+        <button class="boton boton-si" id="btn-si-inicio">zi</button>
+        <button class="boton boton-no" id="btn-no-inicio">no</button>
+      </div>
+    </section>
+
+    <section id="pantalla-segura" class="pantalla">
+      <h1>tas segura¿</h1>
+      <p class="subtitulo">estas aceptando pasar toda tu vida conmigo jeje </p>
+      <div class="botones botones-contador">
+        <button class="boton boton-si" id="btn-si-segura">ke si ke si</button>
+        <button class="boton boton-contador oculto" id="btn-contador"> presioname 100 veces jeje (0/100)</button>
+      </div>
+      <p id="mensaje-contador" class="mensaje" aria-live="polite"></p>
+    </section>
+
+    <section id="pantalla-fotos" class="pantalla">
+      <h1>y esto qué es? jeje</h1>
+      <p class="subtitulo">nomemientas amor</p>
+      <div class="galeria">
+        <img src="assets/imagenes/foto1.jpg" alt="Recuerdo 1">
+        <img src="assets/imagenes/foto2.jpg" alt="Recuerdo 2">
+        <img src="assets/imagenes/foto3.jpg" alt="Recuerdo 3">
+        <img src="assets/imagenes/foto4.jpg" alt="Recuerdo 4">
+      </div>
+      <div class="botones">
+        <button class="boton boton-si" id="btn-bueno">bueeeno está bien</button>
+        <button class="boton boton-no" id="btn-no-se">no se</button>
+      </div>
+    </section>
+
+    <section id="pantalla-mentirosa" class="pantalla">
+      <h1>mentirosa &gt;:c</h1>
+      <p class="subtitulo">si sabes amor</p>
+      <button class="boton boton-si" id="btn-volver-mentirosa">Volver</button>
+    </section>
+
+    <section id="pantalla-de-verdad" class="pantalla">
+      <h1>de verdad? c:</h1>
+      <p class="subtitulo">mastevale amor</p>
+      <button class="boton boton-si" id="btn-video">si, de verdad </button>
+    </section>
+
+    <section id="pantalla-video" class="pantalla">
+      <h1>osiii</h1>
+      <video id="video-final" controls playsinline>
+        <source src="assets/video/video.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+      <p class="subtitulo">te amo mi amor </p>
+    </section>
+  </main>
+</body>
+</html>

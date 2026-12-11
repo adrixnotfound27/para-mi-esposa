@@ -1,0 +1,43 @@
+PÁGINA: ¿QUIERES SER MI ESPOSA?
+
+1. Abre la carpeta pregunta_esposa en Visual Studio Code.
+2. Coloca tus cuatro imágenes en:
+   assets/imagenes/
+   y nómbralas exactamente:
+   - foto1.jpg
+   - foto2.jpg
+   - foto3.jpg
+   - foto4.jpg
+
+   Si tus fotos son PNG, cambia las extensiones en index.html (por ejemplo foto1.png).
+
+3. Coloca tu video en:
+   assets/video/
+   y nómbralo exactamente:
+   video.mp4
+
+   Si el video tiene otro nombre o formato, cambia la ruta del <source> en index.html.
+
+4. Para probar la página:
+   - Abre la carpeta en Visual Studio Code.
+   - Abre index.html con la extensión Live Server (recomendado), o directamente en el navegador.
+
+ESTRUCTURA:
+
+pregunta_esposa/
+├── index.html
+├── css/
+│   └── estilos.css
+├── js/
+│   └── script.js
+└── assets/
+    ├── imagenes/
+    │   ├── foto1.jpg
+    │   ├── foto2.jpg
+    │   ├── foto3.jpg
+    │   └── foto4.jpg
+    └── video/
+        └── video.mp4
+
+Las carpetas de imágenes y video se incluyen vacías; agrega ahí tus propios archivos.
+El contador se activa después de pulsar “¡Sí, segurísima!” y avanza hasta 100.
